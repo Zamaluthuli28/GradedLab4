@@ -1,0 +1,32 @@
+img.mandela {
+  width: 120px;
+  height: 100px;
+  object-fit: cover;
+  cursor: pointer;
+  border: 3px solid transparent;
+  margin: 5px;
+}
+
+img.selected {
+  border: 3px solid green;
+}
+
+#favorites {
+  margin-top: 15px;
+  min-height: 120px;
+  padding: 10px;
+}
+
+#actions {
+  margin-top: 15px;
+}
+
+#counter,
+#confirmation {
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+#confirmation {
+  color: green;
+}
